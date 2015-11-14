@@ -1,4 +1,4 @@
-# Release process
+### Release process
 
 ```
 # Set version to release version
